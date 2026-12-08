@@ -1,0 +1,73 @@
+/* Gaya tambahan di luar utilitas Tailwind */
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; }
+
+/* Menu navbar: garis aktif di bawah item (107x6, sesuai Figma) */
+.nav-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  height: 85px;
+}
+.nav-link:hover span { color: #a95728; }
+.nav-link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 107px;
+  height: 6px;
+  transform: translateX(-50%);
+  border-radius: 15px;
+  background: #643114;
+}
+
+/* Ilustrasi latar hero (awan + atap rumah adat) */
+.hero-art {
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/img/hero-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right top;
+  pointer-events: none;
+}
+
+/* Animasi kartu saat filter berganti */
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+.card-in { animation: card-in .35s ease both; }
+
+/* Sorot kartu hasil pencarian */
+@keyframes pulse-hit {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(169, 87, 40, 0); }
+  30%      { box-shadow: 0 0 0 6px rgba(169, 87, 40, .35); }
+}
+.card-hit { animation: pulse-hit 1.6s ease 1; }
+
+/* Huruf VISI / MISI tersusun vertikal */
+.vertical-letters {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: .15em;
+}
+@media (max-width: 1023px) {
+  .vertical-letters {
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    letter-spacing: .2em;
+  }
+}
+
+:focus-visible { outline: 3px solid #a95728; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@source "../*.html";
+@source "../js/*.js";
+
+/* Token desain dari Figma */
+@theme {
+  --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-playfair: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "Roboto Mono", ui-monospace, monospace;
+  --font-abee: "ABeeZee", ui-sans-serif, sans-serif;
+
+  --color-cream: #fcf3e9;
+  --color-cream-2: #fcf7f1;
+  --color-brown: #643114;
+  --color-rust: #a95728;
+  --color-sand: #f3dabf;
+  --color-card: #ead9c4;
+  --color-chip: #f7e6d0;
+  --color-tile: #f8e4d0;
+  --color-line: #e8d5c1;
+}

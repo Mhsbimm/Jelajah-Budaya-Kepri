@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budaya | Jelajah Budaya Kepri</title>
+  <meta name="description" content="Rumah adat dan tari tradisional Kepulauan Riau.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ABeeZee&family=Playfair+Display:wght@500;600;700;800;900&family=Poppins:wght@600;700;800&family=Roboto+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cream font-poppins text-black antialiased" data-page="budaya">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="relative overflow-hidden bg-cream">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-[1440px] px-6 pb-12 pt-10 lg:px-[89px]">
+        <span class="inline-block rounded-[10px] bg-sand px-2 py-1 font-mono text-[13px] font-bold text-brown">Mengenal, Menjaga, dan Melestarikan</span>
+        <h1 class="mt-5 font-poppins text-[40px] font-extrabold leading-[1.1] sm:text-6xl lg:text-[76px]">
+          Warisan Budaya
+          <span class="block text-rust">Kepulauan Riau</span>
+        </h1>
+        <p class="mt-8 max-w-[600px] text-sm font-semibold leading-normal opacity-80">Kepulauan Riau memiliki kekayaan budaya yang beragam, mulai dari rumah adat, tarian tradisional, pakaian adat hingga berbagai tradisi.</p>
+      </div>
+    </section>
+
+    <section class="relative z-10 bg-cream-2">
+      <div class="mx-auto max-w-[1320px] px-6 py-10">
+        <div id="chips" class="flex flex-wrap gap-4 lg:gap-6" role="group" aria-label="Filter kategori"></div>
+        <p id="status" class="sr-only" aria-live="polite"></p>
+        <div id="grid" class="mt-8 grid gap-x-8 gap-y-6 md:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>window.CATALOG_PAGE = 'budaya';</script>
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

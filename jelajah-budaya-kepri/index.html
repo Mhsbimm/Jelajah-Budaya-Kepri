@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jelajah Budaya Kepri</title>
+  <meta name="description" content="Mengenal kekayaan budaya dan kuliner khas Kepulauan Riau dalam satu tempat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ABeeZee&family=Playfair+Display:wght@500;600;700;800;900&family=Poppins:wght@600;700;800&family=Roboto+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cream font-poppins text-black antialiased" data-page="beranda">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-cream">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-[1440px] px-6 pb-14 pt-10 lg:px-20 lg:pb-12">
+        <span class="inline-block rounded-[10px] bg-sand px-2 py-1 font-mono text-[13px] font-bold text-brown">Jelajahi • Kenali • Lestarikan</span>
+        <h1 class="mt-5 font-poppins text-[44px] font-extrabold leading-[1.1] sm:text-6xl lg:text-[76px]">
+          Jelajah budaya
+          <span class="block text-rust">Kepri</span>
+        </h1>
+        <p class="mt-8 max-w-[340px] text-sm font-semibold leading-normal opacity-80">Mengenal kekayaan budaya dan kuliner khas Kepulauan Riau dalam satu tempat</p>
+        <a href="budaya.html" class="mt-12 inline-flex h-8 w-[158px] items-center justify-center gap-2 rounded-[10px] bg-brown text-sm font-semibold text-white transition hover:bg-rust">
+          Mulai Jelajah
+          <img src="assets/img/icon-arrow.png" alt="" class="h-[26px] w-[26px] object-contain" onerror="this.style.visibility='hidden'">
+        </a>
+      </div>
+    </section>
+
+    <!-- Kategori utama -->
+    <section id="kategori" class="relative z-10 bg-cream-2 pb-16 pt-2">
+      <div class="mx-auto max-w-[1440px] px-6 lg:px-[66px]">
+        <h2 class="py-3 font-poppins text-[28px] font-bold sm:text-4xl lg:pl-[47px]">Kategori Utama</h2>
+        <div class="mt-6 grid gap-6 md:grid-cols-3 lg:gap-[45px]">
+          <a href="budaya.html?filter=rumah-adat" class="flex h-[229px] flex-col items-center justify-center rounded-2xl bg-tile text-center transition hover:-translate-y-1 hover:shadow-lg">
+            <span class="font-playfair text-[32px] font-extrabold">Rumah Adat</span>
+            <span class="font-playfair text-xl font-extrabold">Kenali rumah adat khas kepri</span>
+          </a>
+          <a href="budaya.html?filter=tari" class="flex h-[229px] flex-col items-center justify-center rounded-2xl bg-tile text-center transition hover:-translate-y-1 hover:shadow-lg">
+            <span class="font-playfair text-[32px] font-extrabold">Tari Tradisional</span>
+            <span class="font-playfair text-xl font-extrabold">Pelajari tarian khas kepri</span>
+          </a>
+          <a href="kuliner.html?filter=makanan" class="flex h-[229px] flex-col items-center justify-center rounded-2xl bg-tile text-center transition hover:-translate-y-1 hover:shadow-lg">
+            <span class="font-playfair text-[32px] font-extrabold">Makanan</span>
+            <span class="font-playfair text-xl font-extrabold">Nikmati kuliner khas kepri</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+</body>
+</html>
